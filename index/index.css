@@ -8,4 +8,7 @@ nav li {
     margin-right: 150px;
 }
 
-nav li: hover {}
+nav li: hover {
+    text-decoration: underline;
+    color: #ff0000;
+}
